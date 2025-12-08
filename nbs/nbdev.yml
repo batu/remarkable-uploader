@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "remarkable_uploader"
+  site-url: "https://batu.github.io/remarkable_uploader"
+  description: "Upload pdfs to remarkable."
+  repo-branch: main
+  repo-url: "https://github.com/batu/remarkable_uploader"
