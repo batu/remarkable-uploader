@@ -41,8 +41,15 @@ Thumbs.db
 /CLAUDE.md.bak
 # END Ruler Generated Files
 
+# Secrets and credentials
 *client_secret*
 credentials.json
 token.json
 settings.yaml
 *.env
+cookies.json
+
+# Test outputs
+substack_test.pdf
+test_pdf/
+*.pdf
